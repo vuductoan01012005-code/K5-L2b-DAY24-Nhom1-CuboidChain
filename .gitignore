@@ -1,7 +1,6 @@
 /data/
 /gold/
 /submission/
-/snapshots/
 /results/
 /.venv/
 __pycache__/
