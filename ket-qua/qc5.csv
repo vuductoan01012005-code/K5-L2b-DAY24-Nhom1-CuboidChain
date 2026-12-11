@@ -1,0 +1,27 @@
+qc_id,lat,frame,box_id,class,dist_m,dung_sai,ma_loi,muc,rule_id,ambiguous_pending,ghi_chu
+QC001,L1,s01f01,4032,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC002,L1,s01f01,4043,unknown,,1,E6,can_xac_minh,R_PTS,0,DEMO - chuyen tu flag R1
+QC003,L1,s01f01,4199,unknown,,1,E3,can_xac_minh,R_SIZE,0,DEMO - chuyen tu flag R1
+QC004,L1,s01f02,4052,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC005,L1,s01f02,4070,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC006,L1,s01f02,4070,unknown,,1,E6,can_xac_minh,R_PTS,0,DEMO - chuyen tu flag R1
+QC007,L1,s01f03,4073,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC008,L1,s01f04,4119,unknown,,1,E3,can_xac_minh,R_SIZE,0,DEMO - chuyen tu flag R1
+QC009,L1,s01f05,4150,unknown,,1,E6,can_xac_minh,R_PTS,0,DEMO - chuyen tu flag R1
+QC010,L1,s01f06,4193,unknown,,1,E3,can_xac_minh,R_SIZE,0,DEMO - chuyen tu flag R1
+QC011,L2,s01f07,4514,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC012,L2,s01f07,4522,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC013,L2,s01f08,4543,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC014,L2,s01f09,4706,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC015,L2,s01f09,4707,unknown,,1,E3,can_xac_minh,R_SIZE,0,DEMO - chuyen tu flag R1
+QC016,L2,s01f10,4605,unknown,,1,E3,can_xac_minh,R_SIZE,0,DEMO - chuyen tu flag R1
+QC017,L2,s01f10,4610,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC018,L2,s01f11,4642,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC019,L2,s01f11,4643,unknown,,1,E3,can_xac_minh,R_SIZE,0,DEMO - chuyen tu flag R1
+QC020,L2,s01f12,4672,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC021,L2,s01f12,4713,unknown,,1,E3,can_xac_minh,R_SIZE,0,DEMO - chuyen tu flag R1
+QC022,L3,s01f13,4142,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC023,L3,s01f14,4165,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC024,L3,s01f15,4191,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1
+QC025,L3,s01f15,4204,unknown,,1,E6,can_xac_minh,R_PTS,0,DEMO - chuyen tu flag R1
+QC026,L3,s01f16,4227,unknown,,1,E2,can_xac_minh,R_DAY,0,DEMO - chuyen tu flag R1

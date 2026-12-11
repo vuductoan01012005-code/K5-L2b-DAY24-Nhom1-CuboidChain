@@ -1,0 +1,17 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s01f01,F001,cho_xac_minh,unknown,,E2;E6;E3,can_xac_minh,R_DAY;R_PTS;R_SIZE,"box 4032; 4043; 4199",TC,TA,DEMO - tong hop flag R1
+L1,s01f02,F002,cho_xac_minh,unknown,,E2;E6,can_xac_minh,R_DAY;R_PTS,"box 4052; 4070",TC,TA,DEMO - tong hop flag R1
+L1,s01f03,F003,cho_xac_minh,unknown,,E2,can_xac_minh,R_DAY,"box 4073; 4083",TC,TA,DEMO - tong hop flag R1
+L1,s01f04,F004,cho_xac_minh,unknown,,E2;E3,can_xac_minh,R_DAY;R_SIZE,"box 4101; 4119",TC,TA,DEMO - tong hop flag R1
+L1,s01f05,F005,cho_xac_minh,unknown,,E2;E6,can_xac_minh,R_DAY;R_PTS,"box 4133; 4150",TC,TA,DEMO - tong hop flag R1
+L1,s01f06,F006,cho_xac_minh,unknown,,E2;E3,can_xac_minh,R_DAY;R_SIZE,"box 4159; 4193",TC,TA,DEMO - tong hop flag R1
+L2,s01f07,F007,cho_xac_minh,unknown,,E2,can_xac_minh,R_DAY,"box 4514; 4522",TC,TB,DEMO - tong hop flag R1
+L2,s01f08,F008,cho_xac_minh,unknown,,E2,can_xac_minh,R_DAY,"box 4543; 4548",TC,TB,DEMO - tong hop flag R1
+L2,s01f09,F009,cho_xac_minh,unknown,,E2;E3,can_xac_minh,R_DAY;R_SIZE,"box 4706; 4707",TC,TB,DEMO - tong hop flag R1
+L2,s01f10,F010,cho_xac_minh,unknown,,E2;E3;E6,can_xac_minh,R_DAY;R_SIZE;R_PTS,"box 4605; 4610; 4633",TC,TB,DEMO - tong hop flag R1
+L2,s01f11,F011,cho_xac_minh,unknown,,E2;E3,can_xac_minh,R_DAY;R_SIZE,"box 4642; 4643",TC,TB,DEMO - tong hop flag R1
+L2,s01f12,F012,cho_xac_minh,unknown,,E2;E3,can_xac_minh,R_DAY;R_SIZE,"box 4672; 4713",TC,TB,DEMO - tong hop flag R1
+L3,s01f13,F013,cho_xac_minh,unknown,,E2,can_xac_minh,R_DAY,"box 4142",TA,TC,DEMO - tong hop flag R1
+L3,s01f14,F014,cho_xac_minh,unknown,,E2,can_xac_minh,R_DAY,"box 4165",TA,TC,DEMO - tong hop flag R1
+L3,s01f15,F015,cho_xac_minh,unknown,,E2;E6,can_xac_minh,R_DAY;R_PTS,"box 4191; 4204",TA,TC,DEMO - tong hop flag R1
+L3,s01f16,F016,cho_xac_minh,unknown,,E2,can_xac_minh,R_DAY,"box 4227",TA,TC,DEMO - tong hop flag R1
