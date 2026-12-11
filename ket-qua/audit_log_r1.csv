@@ -1,0 +1,19 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+R1,L1,s01f01,101,car,TA,TB,1,E1,chinh,co,T,Cuboid chua bao sat vat the
+R1,L1,s01f02,102,truck,TA,TC,1,E2,chinh,co,T,Kich thuoc cuboid chua hop ly
+R1,L1,s01f03,103,car,TA,TB,1,E3,nhe,co,K1,Goc yaw chua khop huong doi tuong
+R1,L1,s01f04,104,car,TA,TC,1,E1,chinh,co,T,Tam cuboid bi lech
+R1,L1,s01f05,105,truck,TA,TB,1,E2,nang,co,K1,Cuboid bao gom ca vung nen
+R1,L1,s01f06,106,car,TA,TC,1,E3,nhe,khong,K2,Can kiem tra lai huong doi tuong
+R1,L2,s01f07,107,car,TB,TC,1,E1,chinh,co,T,Cuboid chua bao het vat the
+R1,L2,s01f08,108,truck,TB,TA,1,E2,chinh,co,K1,Kich thuoc chieu dai chua chinh xac
+R1,L2,s01f09,109,car,TB,TC,1,E3,nhe,co,T,Goc yaw chua phu hop
+R1,L2,s01f10,110,car,TB,TA,1,E1,chinh,co,K2,Tam cuboid lech khoi doi tuong
+R1,L2,s01f11,111,truck,TB,TC,1,E2,nang,co,K1,Cuboid qua rong so voi vat the
+R1,L2,s01f12,112,car,TB,TA,1,E3,nhe,khong,K2,Can review lai goc xoay
+R1,L3,s01f13,113,car,TC,TA,1,E1,chinh,co,T,Cuboid chua bao sat doi tuong
+R1,L3,s01f14,114,truck,TC,TB,1,E2,chinh,co,K1,Kich thuoc chieu cao chua hop ly
+R1,L3,s01f15,115,car,TC,TA,1,E3,nhe,co,T,Goc yaw chua dung
+R1,L3,s01f16,116,car,TC,TB,1,E1,chinh,co,K2,Tam cuboid bi lech
+R1,L3,s01f17,117,truck,TC,TA,1,E2,nang,co,K1,Cuboid chua bao phu het vat the
+R1,L3,s01f18,118,car,TC,TB,1,E3,nhe,khong,K2,Can xac nhan lai annotation
